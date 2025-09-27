@@ -1,0 +1,321 @@
+// biggest number
+
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a = sc.nextInt();
+     int b = sc.nextInt();
+      if(a>b){
+      System.out.println(a);
+  }
+  else{
+    System.out.println(b);
+  }
+}
+}
+
+//odd or even
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a = sc.nextInt();
+      if(a%2==0){
+      System.out.println("EVEN");
+  }
+  else{
+     System.out.println("ODD");
+  }
+}
+}
+
+// positive or negative or zero
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a = sc.nextInt();
+     if(a > 0){
+      System.out.println("POSITIVE");
+  }
+  else if(a < 0){
+    System.out.println("NEGATIVE");
+  }
+  else{
+    System.out.println("ZERO");
+  }
+}
+}
+
+//divisible by 3or 5
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if(a%3==0 || a%5==0){
+      System.out.println("YES");
+  }
+  else{
+    System.out.println("NO");
+  }
+}
+}
+
+//return absolute value
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a = sc.nextInt();
+      if(a > 0){
+      System.out.println(a);
+  }
+  else{
+    System.out.println(-a);
+  }
+}
+}
+
+//return largest value
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a=sc.nextInt();
+     int b=sc.nextInt();
+     int c=sc.nextInt();
+      if(a>b&&a>c){
+      System.out.println(a);
+  }
+  else if(b>c){
+    System.out.println(b);
+  }
+  else{
+    System.out.println(c);
+  }
+}
+}
+
+
+//return 4 largest value
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+       Scanner sc = new Scanner(System.in);
+      int a=sc.nextInt();
+     int b=sc.nextInt();
+     int c=sc.nextInt();
+     int d = sc.nextInt();
+      if(a>b&&a>c&&a>d){
+      System.out.println(a);
+  }
+  else if(b>c&&b>d){
+    System.out.println(b);
+  }
+  else if(c>d){
+    System.out.println(c);
+}
+else{
+  System.out.println(d);
+}
+}
+}
+
+//return 2nd smallest integer
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    int a=sc.nextInt();
+    int b=sc.nextInt();
+    int c=sc.nextInt();
+    int tot = a+b+c;
+  int largest = ((a>b&&a>c)?a:(b>c)?b:c);
+    int smallest = ((a<b&&a<c)?a:(b<c)?b:c);
+    int middle = (tot-largest-smallest);
+      System.out.println(middle);
+  }
+}
+
+
+//leap year or not
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      if((a%4==0&&a%100!=0)||(a%400==0)){
+      System.out.println("YES");
+  }
+  else{
+    System.out.println("NO");
+  }
+}
+}
+
+//reversed integer is equal to its input
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a = sc.nextInt();
+     int org=a;
+     int rev = 0;
+     while(a!=0){
+       int digit = a%10;
+       rev = rev*10+digit;
+       a=a/10;
+     }
+     if(org==rev){
+      System.out.println("YES");
+  }
+  else{
+          System.out.println("NO");
+
+  }
+}
+}
+
+//weekday
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+    int day = sc.nextInt();
+    switch(day){
+      case 0:
+        System.out.println("Sunday");
+        break;
+    case 1:
+      System.out.println("Monday");
+      break;
+  case 2:
+    System.out.println("Tuesday");
+    break;
+  case 3:
+    System.out.println("Wednesday");
+    break;
+    case 4:
+      System.out.println("Thursday");
+      break;
+      case 5:
+       System.out.println("Friday"); 
+       break;
+       case 6:
+         System.out.println("Saturday"); 
+       break;
+       default:
+       System.out.println("INVALID");
+    }
+    }
+}
+
+
+//find average mark return grade
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int m1 = sc.nextInt();
+      int m2 = sc.nextInt();
+      int m3 = sc.nextInt();
+      int m4 = sc.nextInt();
+      int m5 = sc.nextInt();
+      double avg = (m1+m2+m3+m4+m5)/5;
+      if (avg>=90) {
+      System.out.println("A");
+  }
+  else if(avg>=80&&avg<90){
+    System.out.println("B");
+  }
+  else if(avg>=70&&avg<80){
+    System.out.println("C");
+  }
+  else if(avg>=50&&avg<70){
+    System.out.println("D");
+  }
+  else{
+    System.out.println("F");
+  }
+}
+}
+
+//print hello
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a = sc.nextInt();
+     if(a%3==0){
+       System.out.println("Hello");
+     }
+     else if(a%5==0){
+      System.out.println("World");
+  }
+  else if(a%15==0){
+    System.out.println("HelloWorld");
+  }
+  else{
+    System.out.println("No");
+  }
+}
+}
+
+//print hello
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+     int a = sc.nextInt();
+     if((a%3==0)&&(a%5==0)){
+       System.out.println("HelloWorld");
+     }
+     else if(a%3==0){
+      System.out.println("Hello");
+  }
+  else if(a%5==0){
+      System.out.println("World");
+  }
+  else{
+    System.out.println(a);
+  }
+}
+}
+
+//even or odd
+import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+      Scanner sc = new Scanner(System.in);
+      int a = sc.nextInt();
+      switch(a%2){
+        case 0:
+        System.out.println("EVEN");
+        break;
+      case 1:
+      
+      case -1:
+        System.out.println("ODD");
+        break;
+  default:
+  System.out.println("INVALID");
+}
+}
+}
